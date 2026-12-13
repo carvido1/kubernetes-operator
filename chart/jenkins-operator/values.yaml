@@ -37,10 +37,10 @@ jenkins:
   # repository includes the registry, e.g. --set jenkins.image.repository=my.registry.local/mirror/jenkins
   # Rendered as <repository>:<tag>.
   # It's recommended to use LTS (tag: "lts") version.
-  # A plain full reference string (e.g. "jenkins/jenkins:2.580.2-lts") is still accepted.
+  # A plain full reference string (e.g. "jenkins/jenkins:2.580.3-lts") is still accepted.
   image:
     repository: jenkins/jenkins
-    tag: 2.580.2-lts
+    tag: 2.580.3-lts
 
   # env contains jenkins container environment variables
   env: []
